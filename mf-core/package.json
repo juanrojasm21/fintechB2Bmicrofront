@@ -1,0 +1,12 @@
+{
+  "name": "mf-core",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "webpack serve --mode development",
+    "build": "webpack --mode production"
+  },
+  "dependencies": {
+    "@fintech/ui-core": "*"
+  }
+}

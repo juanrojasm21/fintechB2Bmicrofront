@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "allowJs": true,
+    "jsx": "react-jsx",
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "node",
+    "noEmit": true,
+    "noImplicitAny": false,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "skipLibCheck": true,
+    "strict": false,
+    "target": "ES2020",
+    "paths": {
+      "@/*": ["./src/*"],
+      "@fintech/ui-core": ["../packages/ui-core/src/index.ts"],
+      "@fintech/ui-core/*": ["../packages/ui-core/src/*"]
+    }
+  },
+  "include": ["src"]
+}

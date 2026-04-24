@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "allowJs": true,
+    "noImplicitAny": false,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "skipLibCheck": true,
+    "strictNullChecks": false
+  },
+  "references": [
+    { "path": "./packages/ui-core" },
+    { "path": "./mf-core" },
+    { "path": "./mf-proveedor" },
+    { "path": "./mf-factor" },
+    { "path": "./mf-pagador" }
+  ]
+}

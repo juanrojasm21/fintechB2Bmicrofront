@@ -1,0 +1,46 @@
+{
+  "name": "fintechb2b-microfrontends",
+  "private": true,
+  "version": "0.0.0",
+  "workspaces": [
+    "packages/*",
+    "mf-core",
+    "mf-proveedor",
+    "mf-factor",
+    "mf-pagador"
+  ],
+  "scripts": {
+    "dev": "concurrently --names \"PROV,FACT,PAG,CORE\" --prefix-colors \"green,yellow,cyan,blue\" \"npm run dev --workspace=mf-proveedor\" \"npm run dev --workspace=mf-factor\" \"npm run dev --workspace=mf-pagador\" \"npm run dev --workspace=mf-core\"",
+    "build": "npm run build --workspace=packages/ui-core && concurrently \"npm run build --workspace=mf-core\" \"npm run build --workspace=mf-proveedor\" \"npm run build --workspace=mf-factor\" \"npm run build --workspace=mf-pagador\"",
+    "build:ordered": "npm run build --workspace=packages/ui-core && npm run build --workspace=mf-proveedor && npm run build --workspace=mf-factor && npm run build --workspace=mf-pagador && npm run build --workspace=mf-core"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.23",
+    "@types/react-dom": "^18.3.7",
+    "autoprefixer": "^10.4.21",
+    "concurrently": "^8.2.2",
+    "css-loader": "^7.1.2",
+    "html-webpack-plugin": "^5.6.3",
+    "postcss": "^8.5.6",
+    "postcss-loader": "^8.1.1",
+    "style-loader": "^4.0.0",
+    "tailwindcss": "^3.4.17",
+    "tailwindcss-animate": "^1.0.7",
+    "ts-loader": "^9.5.1",
+    "typescript": "^5.8.3",
+    "webpack": "^5.99.9",
+    "webpack-cli": "^5.1.4",
+    "webpack-dev-server": "^5.2.2"
+  },
+  "dependencies": {
+    "@radix-ui/react-tooltip": "^1.2.7",
+    "@tanstack/react-query": "^5.83.0",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.462.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.1",
+    "sonner": "^1.7.4",
+    "tailwind-merge": "^2.6.0"
+  }
+}
